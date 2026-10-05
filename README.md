@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I’m Sıla Seyhan 👋
 
-<!--
-**silaseyhan/silaseyhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student @ Turkish Aeronautical Association University
 
-Here are some ideas to get you started:
+✈️ Aircraft Engineering Minor
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Engineering student interested in software development, aerospace technologies, robotics and autonomous systems.
+Interests
+
+💻 Software Development
+
+🤖 Robotics & Autonomous Systems
+
+✈️ Aerospace Technologies
+
+🧠 Algorithms & Problem Solving
+Technologies
+
+C++ · Python · Java · Git · GitHub
+Languages
+
+🇹🇷 Turkish — Native
+
+🇬🇧 English — Intermediate
+Connect with Me
+🔗 LinkedIn
+📧 Email
+
+
+
+Currently building my technical skills through coursework, personal projects and hands-on experience.
+ 
