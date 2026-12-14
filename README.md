@@ -29,5 +29,5 @@ Connect with Me
 
 
 
-Currently building my technical skills through coursework, personal projects and hands-on experience...
+Currently building my technical skills through coursework, personal projects and hands-on experience.
  
